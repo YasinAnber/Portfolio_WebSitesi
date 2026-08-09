@@ -14,9 +14,10 @@ const projects = [
     details: [
       'Gerçek Zamanlı Ağırlık Merkezi Tespiti: Köşe yük hücreleri (load cell) ve HX711 modülleriyle hava aracının anlık ağırlık merkezi değişimlerini yüksek hassasiyetle izleyen bir sensör altyapısı kurdum.',
       'Otonom Dengeleme Mekanizması: Algılanan dengesizlikleri, step motor ve lead-screw mekanizması yardımıyla hareket eden akıllı karşı ağırlık sistemi sayesinde otomatik olarak ortadan kaldırdım.',
-      'Uçtan Uca Sistem Entegrasyonu: Arduino tabanlı gömülü donanım mimarisini, Python ve Tkinter ile geliştirilen masaüstü kontrol arayüzüyle birleştirerek işlevsel bir siber-fiziksel platform oluşturdum.'
+      'Uçtan Uca Sistem Entegrasyonu: Arduino tabanlı gömülü donanım mimarisini, Python ve Tkinter ile geliştirilen masaüstü kontrol arayüzüyle birleştirerek işlevsel bir siber-fiziksel platform oluşturdum.',
+      'Yayın ve CI/CD Süreci: Sistem web sitesini React.js ile geliştirip GitHub/Vercel üzerinden canlıya aldım.'
     ],
-    tags: ['Arduino', 'Load Cell', 'HX711', 'Python', 'Tkinter', 'Step Motor', 'Lead-Screw'],
+    tags: ['Arduino', 'Load Cell', 'HX711', 'Python', 'Tkinter', 'Step Motor', 'Lead-Screw', 'React.js', 'CI/CD'],
     aw: ['TUSAŞ LIFT UP en iyi 10 projeden biri', 'Genç Beyinler en iyi 5 proje içinde', 'TÜBİTAK 2209-B', 'EMO BPS'],
     github: 'https://github.com/YasinAnber/codenge_Project',
     demo: 'https://codenge.vercel.app/',
@@ -44,18 +45,29 @@ const projects = [
   },
   {
     n: '04',
+    cat: 'SOFTWARE & OOP',
+    title: 'Tetris Oyunu',
+    sub: 'Java & Nesne Tabanlı Programlama',
+    desc: 'Java ile Nesne Tabanlı Programlama (OOP) prensiplerini uygulayarak; oyun döngüsü, tetromino parçaları ve çarpışma mekanizmalarını modüler sınıf (class) mimarisi üzerinden modelledim.',
+    tags: ['Java', 'OOP', 'Game Loop']
+  },
+  {
+    n: '05',
     cat: 'SOFTWARE & DATABASE',
     title: 'Araç Kiralama Sistemi',
     sub: 'Java & MySQL',
     desc: 'Kullanıcı, araç ve kiralama işlemlerini yöneten veritabanı entegreli uygulama.',
-    tags: ['Java', 'MySQL', 'SQL']
+    details: [
+      'Araç kiralama yönetimi için MySQL üzerinde normalize edilmiş tablo yapıları, ilişkisel veritabanı mimarisi (ER Diyagramı) ve karmaşık SQL sorguları kurguladım.'
+    ],
+    tags: ['Java', 'MySQL', 'SQL', 'ER Diagram']
   }
 ];
 
 const skills = [
-  ['Yazılım Geliştirme', Code2, ['C/C++', 'Java', 'Python', 'JavaScript', 'React.js', '.NET', 'MySQL', 'Git']],
+  ['Yazılım Geliştirme', Code2, ['C/C++', 'C#', 'Java', 'Python', 'JavaScript', 'React.js', '.NET', 'MySQL', 'Git', 'OOP', 'UI/HMI', 'Katmanlı Mimari']],
   ['Veri & Yapay Zeka', BrainCircuit, ['NumPy', 'Pandas', 'Scikit-learn', 'PyTorch', 'Veri Ön İşleme', 'Model Eğitimi', 'Makine Öğrenmesi']],
-  ['Endüstriyel Otomasyon', Factory, ['PLC', 'HIPASE', 'HES', 'Kontrol Sistemleri', 'Otomasyon Altyapıları', 'Sistem Entegrasyonu']],
+  ['Endüstriyel Otomasyon', Factory, ['PLC', 'HIPASE', 'HES', 'Kontrol Sistemleri', 'Otomasyon Altyapıları', 'Sistem Entegrasyonu', 'HMI/SCADA']],
   ['Gömülü Sistemler', Cpu, ['Arduino', 'STM32', 'ARM LPC2148', 'Sensör Entegrasyonu', 'Elektronik Devreler', 'Mikrodenetleyiciler']]
 ];
 
@@ -127,7 +139,7 @@ function App() {
           <div className="meta">
             <span><GraduationCap /> TED Üniversitesi</span>
             <span><Database /> Uygulamalı Veri Analizi Ek Dalı</span>
-            <span><MapPin /> Türkiye</span>
+            <span><MapPin /> Türkiye (Askerlik: Tecilli 2028)</span>
           </div>
         </div>
         <a className="scroll" href="#hakkimda"><ChevronDown /> SCROLL</a>
@@ -154,10 +166,11 @@ function App() {
             <h2>Donanımın, yazılımın ve verinin kesişiminde.</h2>
           </div>
           <div className="copy">
-            <p>Bilgisayar mühendisliği eğitimim boyunca yazılım geliştirme, veri analizi, gömülü sistemler ve endüstriyel otomasyon alanlarında kendimi geliştirdim. Özellikle <strong>yazılım ile fiziksel sistemleri bir araya getiren</strong>, sensörlerden veri toplayan, bu verileri işleyen ve sonuçlara göre sistemin davranışını kontrol eden uygulamalar geliştirmeye odaklanıyorum.</p>
-            <p>ANDRITZ Hydro'daki otomasyon mühendisliği stajımda <strong>PLC tabanlı HIPASE ve HES kontrol altyapıları</strong> üzerinde çalıştım. Limak Teknoloji stajımda ise <strong>React.js ve .NET</strong> ile kurumsal yazılım geliştirme süreçlerine katkı sağladım.</p>
-            <p>En kapsamlı çalışmalarım arasında TUSAŞ LIFT UP kapsamında geliştirdiğimiz <strong>CODENGE</strong> projesi bulunuyor. Load Cell ve HX711 tabanlı sensör sistemi, gerçek zamanlı veri işleme ve hareketli mekanik karşı ağırlık sistemi ile otonom dengeleme gerçekleştiren bir platform geliştirdim.</p>
-            <p>Kariyerimde <strong>endüstriyel otomasyon, gömülü sistemler, veri analizi, yapay zeka ve otonom sistemlerin kesişiminde</strong> çalışmayı hedefliyorum.</p>
+            <p>Bilgisayar Mühendisliği eğitimim boyunca yazılım geliştirme, veri analizi, gömülü sistemler ve endüstriyel otomasyon alanlarında kendimi geliştirdim. Özellikle <strong>Nesne Tabanlı Programlama (OOP), algoritma geliştirme, katmanlı mimari ve Kullanıcı Arayüzü (UI/HMI)</strong> konularında proje ve staj deneyimleri edindim.</p>
+            <p><strong>Yazılım ile fiziksel sistemlerin kesiştiği</strong> problemlere özel ilgi duyuyorum. Sensörlerden veri toplayan, bu verileri gerçek zamanlı işleyen ve elde edilen sonuçlara göre sistem davranışını yönlendiren uygulamalar geliştirmeye odaklanıyorum.</p>
+            <p>Andritz Hydro'daki otomasyon mühendisliği stajımda <strong>PLC tabanlı HIPASE ve HES kontrol altyapıları</strong> ile entegre HMI ve SCADA uygulamaları üzerinde çalıştım. Limak Teknoloji'de ise <strong>React.js ve .NET</strong> kullanarak kurumsal yazılım geliştirme süreçlerine katkı sağladım.</p>
+            <p>En kapsamlı çalışmalarım arasında, TUSAŞ LIFT UP kapsamında geliştirdiğimiz <strong>CODENGE – Hava Araçları İçin Ağırlık Merkezi Tespiti ve Otonom Dengeleme Sistemi</strong> yer alıyor. Projede Load Cell ve HX711 tabanlı sensör sistemi, gerçek zamanlı veri işleme, ağırlık merkezi hesaplama ve hareketli mekanik karşı ağırlık sistemi üzerinde çalışarak <strong>fiziksel bir sistemin yazılım aracılığıyla otonom şekilde dengelenmesini sağlayan</strong> bir platform geliştirdim.</p>
+            <p>Kariyerimde havacılık ve savunma sanayii başta olmak üzere; <strong>gömülü sistemler, endüstriyel otomasyon, veri analizi, yapay zeka ve otonom sistemlerin kesişiminde</strong> çalışmayı hedefliyorum. Öğrenmeye açık bir mühendis olarak, yazılım ve donanımı bir araya getiren gerçek dünya problemlerine çözüm üretmeye devam etmek istiyorum.</p>
           </div>
         </div>
       </section>
@@ -181,9 +194,15 @@ function App() {
             ))}
           </div>
           <div className="tools">
-            <span>Ek Araçlar</span>
+            <span>Ek Araçlar & Süreçler</span>
             <div>
-              {['MATLAB', 'Linux / Ubuntu', 'Wireshark', 'Nmap', 'VMware', 'Vercel'].map(x => <b key={x}>{x}</b>)}
+              {['MATLAB', 'Linux / Ubuntu', 'Wireshark', 'Nmap', 'VMware', 'Vercel', 'Docker', 'CI/CD', 'SDLC', 'UML', 'Agile/Scrum', 'İngilizce (C1)', 'Almanca (A2.1)'].map(x => <b key={x}>{x}</b>)}
+            </div>
+          </div>
+          <div className="tools" style={{ paddingTop: '14px' }}>
+            <span style={{ color: 'var(--accent)' }}>Sertifikalar</span>
+            <div>
+              {['Java Eğitimi', 'Python Eğitimi', 'Web Geliştirme', 'Software Engineering (UML)', 'Supervised Learning', 'Arduino Eğitimi'].map(x => <b key={x} style={{ color: '#c4cad4', borderBottom: '1px dotted var(--accent)' }}>{x}</b>)}
             </div>
           </div>
         </div>
@@ -205,7 +224,6 @@ function App() {
                 </div>
                 <div className="pmain">
                   
-                  {/* SOL SÜTUN: Tamamen metin ve açıklamalar */}
                   <div className="p-text">
                     <h3>{p.title}</h3>
                     <h4>{p.sub}</h4>
@@ -219,7 +237,6 @@ function App() {
                     )}
                   </div>
 
-                  {/* SAĞ SÜTUN: Görsel ve ödüller dengeli bir şekilde alt alta */}
                   <div className="p-visuals">
                     {p.image && (
                       <img src={p.image} alt={p.title} className="project-image" />
@@ -258,7 +275,6 @@ function App() {
               <time><CalendarDays /> Temmuz 2025 — Ağustos 2025</time>
               <div className="dot" />
               <div>
-                {/* ANDRITZ HYDRO LOGO VE İSİM HİZALAMASI */}
                 <div className="exp-header">
                   <img src="/andritz.png" alt="Andritz Hydro" className="exp-logo" />
                   <small>ANDRITZ HYDRO</small>
@@ -269,9 +285,10 @@ function App() {
                   <li>Endüstriyel otomasyon sistemlerinin çalışma prensiplerini ve kontrol altyapılarını inceledim.</li>
                   <li><strong>PLC tabanlı HIPASE</strong> sistemi üzerinde çalışarak endüstriyel kontrol süreçlerinde uygulamalı deneyim kazandım.</li>
                   <li>Otomasyon sistemlerinin bileşenleri arasındaki sistem entegrasyonu ve kontrol süreçlerini gözlemledim.</li>
+                  <li><strong>HMI ve SCADA ekranları geliştirerek</strong> gerçek zamanlı sistem verilerinin görselleştirilmesi ve operatör kontrol arayüzlerinin tasarımında aktif rol aldım.</li>
                 </ul>
                 <div className="minitags">
-                  <span>Industrial Automation</span><span>PLC</span><span>HES</span><span>Control Systems</span>
+                  <span>Industrial Automation</span><span>PLC</span><span>HES</span><span>Control Systems</span><span>HMI / SCADA</span>
                 </div>
               </div>
             </article>
@@ -279,7 +296,6 @@ function App() {
               <time><CalendarDays /> Temmuz 2024 — Ağustos 2024</time>
               <div className="dot" />
               <div>
-                {/* LİMAK TEKNOLOJİ LOGO VE İSİM HİZALAMASI */}
                 <div className="exp-header">
                   <img src="/limak.png" alt="Limak Teknoloji" className="exp-logo" />
                   <small>LİMAK TEKNOLOJİ</small>
@@ -290,9 +306,11 @@ function App() {
                   <li><strong>React.js</strong> kullanarak frontend geliştirme süreçlerinde görev aldım.</li>
                   <li><strong>.NET</strong> tabanlı backend geliştirme çalışmalarına katkıda bulundum.</li>
                   <li>Frontend ve backend bileşenlerinin birlikte çalıştığı kurumsal yazılım mimarisini deneyimledim.</li>
+                  <li>Kurumsal web projelerinde <strong>Katmanlı Mimari (Layered Architecture)</strong> prensiplerine uygun olarak kod geliştirdim.</li>
+                  <li><strong>Git</strong> tabanlı süreçlerle <strong>Agile/Scrum</strong> takım çalışmalarına entegre oldum.</li>
                 </ul>
                 <div className="minitags">
-                  <span>React.js</span><span>.NET</span><span>JavaScript</span><span>Frontend</span><span>Backend</span>
+                  <span>React.js</span><span>.NET</span><span>JavaScript</span><span>Frontend</span><span>Backend</span><span>Agile/Scrum</span><span>Katmanlı Mimari</span>
                 </div>
               </div>
             </article>
@@ -305,7 +323,6 @@ function App() {
           <div>
             <Label>EĞİTİM</Label>
             
-            {/* LOGO VE BAŞLIK İÇİN YENİ HİZALAMA KUTUSU */}
             <div className="edu-header">
               <img src="/tedu.png" alt="TED Üniversitesi Logosu" className="edu-logo" />
               <h2>TED Üniversitesi</h2>
